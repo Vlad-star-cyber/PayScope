@@ -1,6 +1,7 @@
 package com.example.pay_scope.entities;
 
 import com.example.pay_scope.entities.enums.PaymentMethod;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 import org.bson.types.ObjectId;
@@ -12,6 +13,7 @@ import java.time.LocalDate;
 @Document("contracts")
 @Setter
 @Getter
+@AllArgsConstructor
 public class Contract {
 
     @Id

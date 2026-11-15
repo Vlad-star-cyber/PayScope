@@ -1,6 +1,7 @@
 package com.example.pay_scope.entities;
 
 import com.example.pay_scope.entities.enums.InvoiceStatus;
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 import org.bson.types.ObjectId;
@@ -15,6 +16,7 @@ import java.time.Instant;
 @Document("notifications")
 @Getter
 @Setter
+@AllArgsConstructor
 public class Notification {
 
     @Id

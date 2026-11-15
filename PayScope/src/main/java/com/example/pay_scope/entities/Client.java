@@ -1,5 +1,6 @@
 package com.example.pay_scope.entities;
 
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.Setter;
 import org.bson.types.ObjectId;
@@ -11,6 +12,7 @@ import java.time.Instant;
 @Document("clients")
 @Getter
 @Setter
+@AllArgsConstructor
 public class Client {
 
     @Id
