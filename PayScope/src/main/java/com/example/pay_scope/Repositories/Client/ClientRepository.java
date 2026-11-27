@@ -1,4 +1,4 @@
-package com.example.pay_scope.Repositories;
+package com.example.pay_scope.Repositories.Client;
 
 import com.example.pay_scope.entities.Client;
 import com.example.pay_scope.entities.enums.PaymentMethod;
