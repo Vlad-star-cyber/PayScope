@@ -12,11 +12,10 @@ import java.time.LocalDate;
 import java.util.List;
 import java.util.Optional;
 
-public interface PaymentRepository extends MongoRepository<Payment, ObjectId> {
+public interface PaymentRepository extends MongoRepository<Payment, ObjectId>, PaymentRepositoryCustom {
     List<Payment> findByInvoiceIdOrderByPaymentDateAsc(ObjectId invoiceId);
     Optional<Payment> findByIdAndClientId(ObjectId id, ObjectId clientId);
     boolean existsByBankOperationNumber(String bankOperationNumber);
     boolean existsByClientIdAndInvoiceIdAndAmountAndPaymentDate(
             ObjectId clientId, ObjectId invoiceId, BigDecimal amount, LocalDate paymentDate);
-    Page<Payment> search(PaymentFilter f, Pageable pageable);
 }
