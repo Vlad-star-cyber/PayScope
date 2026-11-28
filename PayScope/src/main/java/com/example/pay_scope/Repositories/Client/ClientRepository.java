@@ -12,9 +12,8 @@ import java.util.List;
 import java.util.Optional;
 
 @Repository
-public interface ClientRepository extends MongoRepository<Client, ObjectId> {
+public interface ClientRepository extends MongoRepository<Client, ObjectId>, ClientRepositoryCustom {
     Optional<Client> findByUnp(String unp);
     boolean existsByUnp(String unp);
     Page<Client> findByNameContainingIgnoreCaseOrUnpContaining(String name, String unp, Pageable pageable);
-    List<Client> findByPaymentMethod(PaymentMethod method);
 }
